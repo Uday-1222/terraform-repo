@@ -14,7 +14,7 @@ variable "instance_type" {
   default = "t2.micro"
 }
 
-variable "new-aws-key" {
+variable "ec2_key_name" {
   description = "EC2 key pair name"
   type        = string
 }
